@@ -2,7 +2,7 @@ module github.com/nao1215/sqly
 
 go 1.24.0
 
-replace github.com/nao1215/filesql v0.4.5 => github.com/harkaitz/fork-filesql v0.4.6-0.20251108080943-f1443fcbc2ef
+replace github.com/nao1215/filesql v0.4.5 => github.com/harkaitz/fork-filesql v0.4.6-0.20251116121719-4042d0e61a37
 
 require (
 	github.com/adrg/xdg v0.5.3
@@ -35,7 +35,7 @@ require (
 	github.com/google/flatbuffers v24.3.25+incompatible // indirect
 	github.com/google/subcommands v1.2.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
-	github.com/harkaitz/fork-encoding-csv v0.0.0-20251108075943-a53b0c9078bf // indirect
+	github.com/harkaitz/fork-encoding-csv v0.0.0-20251116121122-d1117664ec18 // indirect
 	github.com/klauspost/asmfmt v1.3.2 // indirect
 	github.com/klauspost/compress v1.18.1 // indirect
 	github.com/klauspost/cpuid/v2 v2.2.8 // indirect
